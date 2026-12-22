@@ -1,5 +1,8 @@
 # Secure Bootloader and OTA Firmware Update Framework
 
+[![tests](https://github.com/jyoshna-kwokutla-embedded/yocto-embedded-linux-gateway/actions/workflows/tests.yml/badge.svg)](https://github.com/jyoshna-kwokutla-embedded/yocto-embedded-linux-gateway/actions/workflows/tests.yml)
+
+
 Secure firmware update framework with A/B slot management and SHA-256 image integrity verification before first boot. A failed verification triggers automatic rollback to the known-good firmware, so an interrupted or corrupted update cannot brick the device.
 
 ## Hardware and Tools
