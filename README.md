@@ -56,3 +56,7 @@ python3 -m unittest test_bootloader_simulation -v
 ## Status
 
 Started December 2026. Status: in development — PC simulation complete, STM32/ESP32 flash partition port next, followed by signature verification and OTA download with interrupted-update recovery.
+
+## Hardware Design
+
+Custom 2-layer PCB designed in Altium Designer with ESP32-WROOM-32E, W25Q128 SPI flash, USB-C 5V input with AMS1117-3.3 regulator, UART header, EN/BOOT buttons and status LED. Schematic, PCB layout, 3D board render (render, not a photograph) and BOM are in the `Hardware Project -2/` folder. Status: board designed and routed, fabrication and bring-up pending.
